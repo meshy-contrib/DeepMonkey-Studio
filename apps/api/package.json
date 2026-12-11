@@ -50,7 +50,7 @@
     "jszip": "^3.10.1",
     "kafkajs": "^2.2.4",
     "meshoptimizer": "1.0.1",
-    "mongodb": "^7.6.0",
+    "mongodb": "^7.9.0",
     "mqtt": "^5.15.2",
     "mssql": "12.7.0",
     "mysql2": "^3.23.2",
