@@ -53,7 +53,7 @@
     "mongodb": "^7.6.0",
     "mqtt": "^5.15.2",
     "mssql": "12.7.0",
-    "mysql2": "^3.23.2",
+    "mysql2": "^3.25.0",
     "net-snmp": "^3.26.3",
     "node-opcua-certificate-manager": "2.178.0",
     "node-opcua-client": "2.178.0",
